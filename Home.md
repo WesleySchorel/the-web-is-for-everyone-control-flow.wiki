@@ -2,8 +2,9 @@
 In deze repository heb ik geleerd hoe je een Control Flow moet tekenen van je Node-code om data te laden (GET), te posten (POST) en te renderen naar HTML (EJS).
 
 ## Inhoud:
-[Analyseren](https://github.com/WesleySchorel/the-web-is-for-everyone-control-flow/wiki#-analyseren)
-[Ontwerpen](https://github.com/WesleySchorel/the-web-is-for-everyone-control-flow/wiki#-ontwerpen)
+* [🔍 Analyseren](https://github.com/WesleySchorel/the-web-is-for-everyone-control-flow/wiki#-analyseren)
+* [🎨 Ontwerpen](https://github.com/WesleySchorel/the-web-is-for-everyone-control-flow/wiki#-ontwerpen)
+* [☑️ Site Map & Control Flow](https://github.com/WesleySchorel/the-web-is-for-everyone-control-flow/wiki#%EF%B8%8F-sitemap--control-flow)
 
 ## 🔍 Analyseren
 Ik heb tijdens dit project de DLC gevolgd. Ik ben dus begonnen met de analyse fase. Tijdens de analyse fase heb ik de workshop van Joost bijgewoont over de Control Flow. In deze workshop heb ik geleerd wat een Control Flow is en hoe ik dit kan gebruiken voor het ontwerpen en bouwen van mijn websites met externe data. Voordat ik de ontwerpfase in ging heb ik gekeken naar de pagina's van mijn website en welke url's bij mijn project horen. 
