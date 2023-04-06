@@ -18,3 +18,8 @@ Hieronder staan de foto's van mijn Site Map en Control Flow.
 Je ziet in de Site Map dat ik begin op de index pagina en vervolgens door gaat naar het projectboard en daarna door gaat naar het toolboard. Er zijn post buttons die je weer doorsturen naar dezelfde pagina.
 
 Je ziet in de Control Flow de logica en de structuur van de code van mijn website. Hiermee heb ik een overzicht proberen te creëren hoe mijn code op volgorde werkt.
+
+![Control Flow](https://user-images.githubusercontent.com/112857487/230420540-f9b054fd-6db9-4ed1-989b-c730ae73c816.jpeg)
+
+
+![sitemap](https://user-images.githubusercontent.com/112857487/230420545-5c6aba57-bd42-4927-8590-2d0feca8e422.jpeg)
